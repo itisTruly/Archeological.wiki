@@ -1,4 +1,4 @@
-There are new Armor trims that can be obtained in the Trial ruins and various mod ruins.
+There are new Armor trims that can be obtained in the Trail ruins and various mod ruins.
 
 ## Past Armor trim
 
