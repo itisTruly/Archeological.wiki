@@ -4,10 +4,9 @@ Ancient old objects deteriorated by time. New items that will be found brushing 
 
 When placed on an Archeology table with a Brush, they will give you different items in many quantities, to make it easier to obtain these. 
 
+![8P](https://github.com/user-attachments/assets/e304f455-4057-4a0f-971c-037d433e409b)
 
-![7P](https://github.com/user-attachments/assets/5097ba63-d803-4555-8bd2-ccb9d25fcbe6)
-
-There are 8 Remains:
+There are 9 Remains:
 
 ### Found in trail ruins, rock ruins, desert ruins and underground ruins:
 * Old Bandage: 3 Paper
@@ -17,6 +16,7 @@ There are 8 Remains:
 * Lost quiver: 7 Arrow
 * Rusty fabric: 3 White wool
 * Ceramic scrap: 2 bricks
+* Rock scraps: 2 flint
 
 ### Found in warm and cold ocean ruins:
 * Weathered trident: 1 Trident with 20 uses left
@@ -29,7 +29,7 @@ There are 8 Remains:
 
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel (only not found in ocean and underground ruins).
 
-![5P](https://github.com/user-attachments/assets/a7b76b52-8629-4cd0-bb6a-bcf9606b7e01)
+![9P](https://github.com/user-attachments/assets/ab402ab7-feb8-4c77-ad61-a01d3b684980)
 
 ### Each statue has a different face, it's just to decorate for now. For now there are 5 Statues:
 * Healthy statue
@@ -45,9 +45,9 @@ Statues are new decorative blocks that can be created with 8 Mud Bricks and Stat
 ## Petroglyphs
 In the new underground ruins, you can find the Petroglyphs, ancient paintings from the past painted by primitive civilizations, which when put together with stone, form Petroglyphs stone blocks with different designs.
 
-![6P](https://github.com/user-attachments/assets/73e2ad8a-15b4-425a-9943-bb5c8b9243f9)
+![10P](https://github.com/user-attachments/assets/06eefaac-4319-4394-83d7-fd3cccb1fb09)
 
-### There are 9 Petroglyphs:
+### There are 12 Petroglyphs:
 * Arrow Petroglyph
 * Skull Petroglyph
 * Archer Petroglyph
@@ -57,3 +57,6 @@ In the new underground ruins, you can find the Petroglyphs, ancient paintings fr
 * Fire Petroglyph
 * Earth Petroglyph
 * Aquatic Petroglyph
+* Home Petroglyph
+* Portal Petroglyph
+* Eye Petroglyph
