@@ -60,3 +60,19 @@ In the new underground ruins, you can find the Petroglyphs, ancient paintings fr
 * Home Petroglyph
 * Portal Petroglyph
 * Eye Petroglyph
+
+## Dark Urns
+Dark Urns are new decorative blocks created from Dark pieces and Deepslate. Dark Pieces are new archaeological items found in the new Deep Ruins, ruins found below layer 0.
+
+By right clicking on a Glow ink sac they glow! By right clicking on them again you can remove the glow.
+
+![12P](https://github.com/user-attachments/assets/2e5ee383-b5d0-447b-9855-158ccefd70b4)
+
+### There are 5 Dark Urns:
+* Fearless
+* Fear
+* Surprise
+* Grumpy
+* Content
+
+
