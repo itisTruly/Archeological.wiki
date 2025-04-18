@@ -17,7 +17,7 @@ Red, blue and green variations. Generates in all forests.
 
 ![14P](https://github.com/user-attachments/assets/34513087-9cdf-479c-81ce-51a1186d35a6)
 
-## Ruinet huts:
+## Ruined huts:
 Small, medium and large variations. Generates in Mangrove swamp and Swamp.
 
 ![13P](https://github.com/user-attachments/assets/860075f7-39b2-482a-8093-d85469262f10)
